@@ -1,6 +1,5 @@
-## Atoms
 
-### UIButton
+## UIButton
 
 #### Primary
 
@@ -38,7 +37,7 @@ UIButton.buildSecondaryButton(string: "Secondary Button") {
 
   
 
-### UILabel
+## UILabel
 The label builder automatically set the following:
 ```swift
 adjustsFontForContentSizeCategory = true
@@ -122,7 +121,7 @@ UILabel.buildErrorLabel {
 Components.Atoms.BulletLabelView(text: "bulleted text")
 ```
 
-### NSMutableAttributedString
+## NSMutableAttributedString
 - [ ] Convert to use the new builder pattern
 
 #### H3
