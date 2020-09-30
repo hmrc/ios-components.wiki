@@ -1,0 +1,1 @@
+- [ ] Add intro to components regarding design 
