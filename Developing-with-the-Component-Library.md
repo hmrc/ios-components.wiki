@@ -1,0 +1,19 @@
+We've added some helper lanes within Fastlane to streamline the development process with this library.
+
+## Helper Lanes
+- `sync_project_with_local_components`
+  - This should be run at the start of your development process, it will set the Swift Package URL in the project set within `LOCAL_PROJECT_PATH` to the local version of this repo and save a copy of the current remote tag within `TAG_FILE`
+
+- `update_dependant_projects` 
+  - Run this when you wish to see changes made within the Component Library reflected within your project. This will commit any outstanding changes under a development message, create a development tag (using current date time to prevent conflicts) and set the Swift Package Manifest of your project to that tag.
+
+- `reset_dependent_projects` 
+  - Resets your project back to the remote URL and tag of the remote component library. It will also remove all the development tags created from your local repo, and remove the `TAG_FILE`. We recommend doing an interactive rebase to clear the commit history of the development commits to keep a clean git history.
+
+## Environment Variables
+For these we recommend adding a `.env` file to into the Fastlane directory with the following variables added: 
+- TAG_FILE 
+  - The file created by the helper lanes to keep track of development tags. This can be called anything you like however we recommend `.tag_values` as this has already been added to `.gitignore`
+- LOCAL_PROJECT_PATH
+  - An absolute path to your local directory
+- REMOTE_COMPONENTS_URL = `https://github.com/hmrc/ios-components`
