@@ -13,7 +13,7 @@ We've added some helper lanes within Fastlane to streamline the development proc
 ## Environment Variables
 For these we recommend adding a `.env` file to into the Fastlane directory with the following variables added: 
 - TAG_FILE 
-  - The file created by the helper lanes to keep track of development tags. This can be called anything you like however we recommend `.tag_values` as this has already been added to `.gitignore`
+  - The file created by the helper lanes to keep track of development tags. This can be called anything you like; however we recommend `.tag_values` as this has already been added to `.gitignore`
 - LOCAL_PROJECT_PATH
-  - An absolute path to your local directory
+  - An absolute path to your local project which uses the Component Library
 - REMOTE_COMPONENTS_URL = `https://github.com/hmrc/ios-components`
