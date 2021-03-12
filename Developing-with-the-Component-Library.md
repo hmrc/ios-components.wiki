@@ -14,7 +14,7 @@ We've added some helper lanes within Fastlane to streamline the development proc
 
 ### Developing with the companion application
 If you're developing the component library whilst using the companion app you *will* still need to use the above lanes.
-The only different (to save constantly changing your `.env` file) is to append `update_companion:true` as the lanes now where the companion app is as it's all in the same repo.
+The only difference (to save constantly changing your `.env` file) is to append `update_companion:true` as the lanes now where the companion app is as it's all in the same repo.
 
 The lanes then become:
 - `sync_project_with_local_components update_companion:true`
