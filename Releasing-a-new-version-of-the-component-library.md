@@ -1,6 +1,6 @@
 The component library release process is pretty much handled entirely by Fastlane.
 
-Somethings which need to be done *before* releasing are:
+Some things which need to be done *before* releasing are:
  - Updated the `CHANGELOG.md` under the `[Unreleased]` section with your changes
  - Have previous had your changes peer-reviewed and merged into master.
 
@@ -15,8 +15,9 @@ After that it will take of everything else for you including the following:
  - Making sure the Swift Package is valid and up to date
  - Stamping the release in the changelog
  - Creating a release branch
- - Tagging the release branch 
+ - Tagging the release commit 
  - Creating a Github release
  - Updating the version in the companion app
  - Creating a release PR to be merged back into master (Please note this step may hang - if so it *can* be cancelled and done manually without undoing any of the previous steps)
 
+After the PR has been released the release branch can be deleted
