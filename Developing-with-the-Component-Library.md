@@ -7,6 +7,8 @@ We've added some helper lanes within Fastlane to streamline the development proc
 - `update_dependent_projects` 
   - Run this when you wish to see changes made within the Component Library reflected within your project. This will commit any outstanding changes under a development message, create a development tag (using current date time to prevent conflicts) and set the Swift Package Manifest of your project to that tag.
 
+  NOTE: Before Xcode 12.4 some work needs to be done inside Xcode to actually get your project to point at this new tag however, within the Swift Package Manager view within your project, double click the component library package to bring up the package rules. Just click done and it should bring up a dialogue asking to read from disk. Just tap read from disk and it should resolve the new component version.
+
 - `reset_dependent_projects` 
   - Resets your project back to the remote URL and tag of the remote component library. It will also remove all the development tags created from your local repo, and remove the `TAG_FILE`. We recommend doing an interactive rebase to clear the commit history of the development commits to keep a clean git history.
 
