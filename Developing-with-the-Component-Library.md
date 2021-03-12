@@ -12,6 +12,15 @@ We've added some helper lanes within Fastlane to streamline the development proc
 - `reset_dependent_projects` 
   - Resets your project back to the remote URL and tag of the remote component library. It will also remove all the development tags created from your local repo, and remove the `TAG_FILE`. We recommend doing an interactive rebase to clear the commit history of the development commits to keep a clean git history.
 
+### Developing with the companion application
+If you're developing the component library whilst using the companion app you *will* still need to use the above lanes.
+The only different (to save constantly changing your `.env` file) is to append `update_companion:true` as the lanes now where the companion app is as it's all in the same repo.
+
+The lanes then become:
+- `sync_project_with_local_components update_companion:true`
+- `update_dependent_projects update_companion:true` 
+- `reset_dependent_projects update_companion:true` 
+
 ## Environment Variables
 For these we recommend adding a `.env` file to into the Fastlane directory with the following variables added: 
 - TAG_FILE 
@@ -20,9 +29,9 @@ For these we recommend adding a `.env` file to into the Fastlane directory with 
   - An absolute path to your local project which uses the Component Library
 - REMOTE_COMPONENTS_URL = `https://github.com/hmrc/ios-components.git`
 
-Example `.env` file
+Example `.env` file:
 ```
-LOCAL_PROJECT_PATH = /Users/markwebb/{path-to-repo}/ngc-ios-app-private/_iOS/HMRCNextGenConsumer.xcodeproj
+LOCAL_PROJECT_PATH = /Users/{your_user}/{path-to-project}/{project_name}.xcodeproj
 REMOTE_COMPONENTS_URL = https://github.com/hmrc/ios-components.git
 TAG_FILE = .tag_values
 ```
