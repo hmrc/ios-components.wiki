@@ -18,4 +18,11 @@ For these we recommend adding a `.env` file to into the Fastlane directory with 
   - The file created by the helper lanes to keep track of development tags. This can be called anything you like; however we recommend `.tag_values` as this has already been added to `.gitignore`
 - LOCAL_PROJECT_PATH
   - An absolute path to your local project which uses the Component Library
-- REMOTE_COMPONENTS_URL = `https://github.com/hmrc/ios-components`
+- REMOTE_COMPONENTS_URL = `https://github.com/hmrc/ios-components.git`
+
+Example `.env` file
+```
+LOCAL_PROJECT_PATH = /Users/markwebb/{path-to-repo}/ngc-ios-app-private/_iOS/HMRCNextGenConsumer.xcodeproj
+REMOTE_COMPONENTS_URL = https://github.com/hmrc/ios-components.git
+TAG_FILE = .tag_values
+```
