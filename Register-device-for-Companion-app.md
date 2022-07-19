@@ -4,7 +4,7 @@ Add the device on Bitrise at https://app.bitrise.io/me/profile#/test_devices
 
 e.g.
 ```
-iPhone SE 2nd gen (Bill)
+iPhone SE 2nd gen (Steve)
 00008022-00040D0446D1402E
 ```
 
