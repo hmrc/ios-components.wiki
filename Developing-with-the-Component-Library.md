@@ -1,3 +1,5 @@
+# WARNING - OUT OF DATE - DO NOT USE THESE SCRIPTS - INSTEAD DRAG SPM LIB INTO COMPANION PROJECT IN SAME MANNER AS https://github.com/hmrc/ios-app/wiki/Swift-Package-Manager-Development
+
 We've added some helper lanes within Fastlane to streamline the development process with this library.
 
 ## Helper Lanes
