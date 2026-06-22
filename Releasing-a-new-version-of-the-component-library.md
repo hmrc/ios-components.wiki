@@ -22,4 +22,4 @@ After that it will take of everything else for you including the following:
  - Starting the release pipeline on Bitrise via an API call. See [release.sh](https://github.com/hmrc/ios-components/blob/master/release.sh)
  - A Bitrise personal access token is needed in your shell path, saved under the name `BITRISE_TOKEN`. See [Bitrise docs](https://devcenter.bitrise.io/api/authentication).
 After the PR has been released the release branch can be deleted
- - Two environment variables, `IOS_COMPONENTS_APP_SLUG` & `IOS_COMPONENTS_RELEASE_WORKFLOW_ID` will also need to be included in your ~/.zshrc profile. Speak with [Chris](https://github.com/chrisob55) to obtain these values.
+ - Two environment variables, `IOS_COMPONENTS_APP_SLUG` & `IOS_COMPONENTS_RELEASE_WORKFLOW_ID` will also need to be included in your ~/.zshrc profile.
